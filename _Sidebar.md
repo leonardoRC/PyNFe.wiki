@@ -1,0 +1,1 @@
+[reger](https://github.com/leonardoRC/PyNFe/wiki/_new?wiki[name]=_Sidebar)
